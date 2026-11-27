@@ -1,0 +1,27 @@
+{
+  "plan_id": null,
+  "player_id": null,
+  "session_number": null,
+  "session_date": null,
+  "session_duration_min": null,
+  "session_goal": null,
+  "player_snapshot": {
+    "level": null,
+    "return_rate": null,
+    "reaction_time_ms": null,
+    "limitations": null,
+    "notes": null
+  },
+  "constraints": {
+    "max_speed_kmh": null,
+    "allowed_zones": [],
+    "max_session_min": null,
+    "max_consecutive_high_intensity": null,
+    "mandatory_rest": null
+  },
+  "drills": [],
+  "progression_rules": [],
+  "coach_decision": null,
+  "coach_id": null,
+  "approved_at": null
+}

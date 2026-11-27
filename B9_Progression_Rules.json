@@ -1,0 +1,77 @@
+{
+  "rule_catalog": [
+    {
+      "rule_id": "PR-01",
+      "scope": "within_session",
+      "name_vi": "Giữ nguyên",
+      "name_en": "Hold settings"
+    },
+    {
+      "rule_id": "PR-02",
+      "scope": "within_session",
+      "name_vi": "Tiến triển từng nấc",
+      "name_en": "Progress by one step"
+    },
+    {
+      "rule_id": "PR-03",
+      "scope": "within_session",
+      "name_vi": "Tăng độ khó khi ổn định",
+      "name_en": "Increase difficulty after stable performance"
+    },
+    {
+      "rule_id": "PR-04",
+      "scope": "within_session",
+      "name_vi": "Mở rộng vùng đích",
+      "name_en": "Expand target zones"
+    },
+    {
+      "rule_id": "PR-05",
+      "scope": "within_session",
+      "name_vi": "Giảm tải khi hiệu suất suy giảm",
+      "name_en": "Reduce workload after a decline"
+    },
+    {
+      "rule_id": "PR-06",
+      "scope": "within_session",
+      "name_vi": "Điều chỉnh theo thời gian phản ứng",
+      "name_en": "Adjust to reaction time"
+    },
+    {
+      "rule_id": "PR-07",
+      "scope": "within_session",
+      "name_vi": "Thay đổi kiểu phát",
+      "name_en": "Change the feed pattern"
+    },
+    {
+      "rule_id": "PR-08",
+      "scope": "within_session",
+      "name_vi": "Tiến triển theo hiệp",
+      "name_en": "Progress between sets"
+    },
+    {
+      "rule_id": "PR-09",
+      "scope": "within_session",
+      "name_vi": "Dừng bài khi quá tải",
+      "name_en": "Stop an overly demanding drill"
+    },
+    {
+      "rule_id": "PR-10",
+      "scope": "between_sessions",
+      "name_vi": "Điều chỉnh độ khó ban đầu",
+      "name_en": "Adjust starting difficulty"
+    },
+    {
+      "rule_id": "PR-11",
+      "scope": "between_sessions",
+      "name_vi": "Phân bổ dạng kỹ thuật",
+      "name_en": "Allocate time by stroke type"
+    },
+    {
+      "rule_id": "PR-12",
+      "scope": "between_sessions",
+      "name_vi": "Điều chỉnh thời gian nghỉ",
+      "name_en": "Adjust rest periods"
+    }
+  ],
+  "rules": []
+}
